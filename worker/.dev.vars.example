@@ -1,0 +1,15 @@
+## Copy this file to .dev.vars (which is gitignored) for local `wrangler dev`.
+## In production these are set with `wrangler secret put <NAME>` instead —
+## never committed, never put in wrangler.toml.
+
+# Password organizers type into /admin to log in.
+ADMIN_PASSWORD=change-me-please
+
+# Random long string used to sign admin session tokens. Generate one with:
+#   openssl rand -base64 48
+ADMIN_SESSION_SECRET=change-me-too-please-make-it-long-and-random
+
+# Optional: salt mixed into hashed uploader IPs (used only for the abuse
+# rate-limit fallback — IPs are never stored in plaintext). Any random
+# string is fine; it doesn't need to be memorable.
+IP_HASH_SALT=some-random-salt-value
