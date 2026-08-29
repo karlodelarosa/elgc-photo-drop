@@ -19,7 +19,7 @@ bucket_name = "photo-drop-photos"
 [[d1_databases]]
 binding = "DB"
 database_name = "photo-drop-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "1ac95994-51f3-43a9-96db-88b2ad4ae93f"
 
 # Optional native rate limiting for /api/upload. If this binding causes
 # issues on your account/plan, delete this block — the API automatically
