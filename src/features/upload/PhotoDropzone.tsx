@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import type { DragEvent } from "react";
+import { MAX_PHOTO_MB } from "../../config";
 
 interface PhotoDropzoneProps {
   onFilesSelected: (files: FileList) => void;
@@ -41,7 +42,7 @@ export function PhotoDropzone({ onFilesSelected, disabled }: PhotoDropzoneProps)
         Piliin ang mga larawan mula sa gallery ng iyong phone, o kumuha agad ng bago.
       </p>
       <span className="mt-1 rounded-full bg-green-900/8 px-3 py-1 text-xs font-medium text-green-900/50">
-        JPG · PNG · WEBP · hanggang 10MB bawat larawan
+        JPG · PNG · WEBP · hanggang {MAX_PHOTO_MB}MB bawat larawan
       </span>
       <input
         ref={inputRef}

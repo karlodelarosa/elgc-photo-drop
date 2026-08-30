@@ -37,7 +37,7 @@ namespace_id = "1001"
 # Max size (bytes) accepted for the "full" image variant per photo. Keep in
 # sync with VITE_MAX_UPLOAD_MB in the frontend's .env (that's a client-side
 # UX hint only — this is the value actually enforced).
-MAX_UPLOAD_BYTES = "10485760"
+MAX_UPLOAD_BYTES = "15728640"
 MAX_CONTRIBUTOR_NAME_LENGTH = "60"
 # Set to your production origin(s) once you have a custom domain, e.g.
 # "https://photos.example.com". "*" is fine for local dev / same-origin

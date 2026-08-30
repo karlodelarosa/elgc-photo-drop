@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ACCEPTED_MIME_TYPES, MAX_FILES_PER_UPLOAD, MAX_PHOTO_BYTES } from "../../config";
+import { ACCEPTED_MIME_TYPES, MAX_FILES_PER_UPLOAD, MAX_PHOTO_BYTES, MAX_PHOTO_MB } from "../../config";
 import { processPhoto } from "../../lib/image";
 import { uploadPhoto } from "../../lib/api";
 
@@ -74,7 +74,7 @@ export function useUpload() {
     if (rejectedType || rejectedSize) {
       const parts: string[] = [];
       if (rejectedType) parts.push(`${rejectedType} file(s) na hindi JPG/PNG/WEBP`);
-      if (rejectedSize) parts.push(`${rejectedSize} file(s) na lampas sa 10MB`);
+      if (rejectedSize) parts.push(`${rejectedSize} file(s) na lampas sa ${MAX_PHOTO_MB}MB`);
       setGlobalError(`Hindi na-add: ${parts.join(", ")}.`);
     } else if (incomingArray.length > room) {
       setGlobalError(`Pinakamarami ay ${MAX_FILES_PER_UPLOAD} na larawan sa bawat pag-upload.`);
