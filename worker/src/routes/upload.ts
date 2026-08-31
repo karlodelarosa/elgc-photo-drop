@@ -34,7 +34,7 @@ export async function handleUpload(c: Context<{ Bindings: Env }>) {
     return c.json({ error: "Kulang ang larawan sa upload." }, 400);
   }
 
-  const maxUploadBytes = Number(c.env.MAX_UPLOAD_BYTES) || 15 * 1024 * 1024;
+  const maxUploadBytes = Number(c.env.MAX_UPLOAD_BYTES) || 20 * 1024 * 1024;
   if (full.size === 0 || full.size > maxUploadBytes) {
     return c.json({ error: `Ang larawan ay dapat wala pang ${Math.round(maxUploadBytes / (1024 * 1024))}MB.` }, 400);
   }

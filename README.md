@@ -175,7 +175,7 @@ These are baked into the static build and are not secrets.
 
 | Variable | Purpose |
 |---|---|
-| `MAX_UPLOAD_BYTES` | Max size in bytes for the "full" image variant (default 15MB) |
+| `MAX_UPLOAD_BYTES` | Max size in bytes for the "full" image variant (default 20MB) |
 | `MAX_CONTRIBUTOR_NAME_LENGTH` | Max chars kept from the optional name field |
 | `ALLOWED_ORIGIN` | CORS origin for `/api/*` (`*` is fine for the default same-Worker setup) |
 
